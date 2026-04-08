@@ -1,4 +1,4 @@
-## Prompt for creating excel from menu image and upload into isselo
+## Prompt for creating excel file from menu image to easily upload into isselo
 
 Enter bellow prompt into chatGPT or clade AI and attach excel format templete and menu images
 
